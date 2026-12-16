@@ -23,7 +23,7 @@
 I build and maintain web applications, internal systems, and mobile apps from Indonesia.
 
 - **Kopnus** (2022 – Present): Work on payment platforms, booking systems, and back-office tools. Maintain internal React and Svelte UI libraries and review team merge requests.
-- **Side Projects**: Build standalone Android apps with Flutter and Go, and deploy small web utilities on my own Linux VPS.
+- **Side Projects**: Build web applications, internal tools, and experimental utilities deployed on my own Linux VPS.
 
 ---
 
@@ -37,9 +37,9 @@ I build and maintain web applications, internal systems, and mobile apps from In
       <code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=id.lunaapp.tracker"><strong>Luna</strong></a><br/>
-      Android calendar and daily tracker app.<br/><br/>
-      <code>Flutter</code> <code>Golang</code> <code>Linux VPS</code>
+      <a href="https://www.kopnus.com"><strong>Kopnus Web Platform</strong></a><br/>
+      Web applications, booking & payment flows, and internal UI systems.<br/><br/>
+      <code>React</code> <code>Svelte</code> <code>TypeScript</code>
     </td>
   </tr>
 </table>
@@ -75,7 +75,7 @@ I build and maintain web applications, internal systems, and mobile apps from In
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=doyzfin&layout=compact&theme=transparent&hide_border=true&title_color=94a3b8&text_color=cbd5e1" alt="Top Languages" />
   <br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=doyzfin&theme=flat&no-frame=true&no-bg=true&margin-w=6&column=4&title=Commits,Stars,Repositories,Followers" alt="GitHub Trophies" />
+  <img src="https://github-readme-stats.vercel.app/api?username=doyzfin&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=94a3b8&text_color=cbd5e1&icon_color=38bdf8" alt="GitHub Stats" />
 </div>
 
 ---
