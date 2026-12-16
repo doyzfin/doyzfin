@@ -71,12 +71,7 @@ I build and maintain web applications, internal systems, and mobile apps from In
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=doyzfin&show_icons=true&theme=transparent&hide_border=true&title_color=94a3b8&text_color=cbd5e1&icon_color=38bdf8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=doyzfin&layout=compact&theme=transparent&hide_border=true&title_color=94a3b8&text_color=cbd5e1" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=doyzfin&theme=tokyo-night&bg_color=00000000&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com?user=doyzfin&theme=transparent&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=94a3b8&sideLabels=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" alt="GitHub Streak" />
 </div>
 
 ---
